@@ -1,0 +1,43 @@
+@media(max-width:575px) {
+    .sidebar {
+        display: none;
+    }
+
+    .show {
+        display: block;
+    }
+
+    .card {
+        width: 130px;
+    }
+    .album{
+        display: none;
+    }
+    .control{
+        display: none;
+    }
+    .player{
+        width: 100%;
+        padding-left:0.25rem ;
+        padding-right: 1.25rem;
+    }
+    #search{
+    display: none; 
+}
+.gyab{
+    display: block;
+}
+}
+
+@media(max-width:1000px) {
+    .hide {
+        display: none;
+    }
+    .sidebar {
+        display: none;
+    }
+
+    .show {
+        display: block;
+    }
+}
